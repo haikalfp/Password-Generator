@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Output Files (Don't commit generated passwords!)
+passwords.txt
+*.log
+password_test_output.txt
+
+# Editor/IDE
+.vscode/
+.idea/
